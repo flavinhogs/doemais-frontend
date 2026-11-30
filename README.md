@@ -53,7 +53,7 @@ A comunicação acontece por meio de requisições HTTP, com troca de dados no f
 ### 1. Clonar o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/flavinhogs/doemais-frontend.git
 ```
 
 ### 2. Entrar na pasta do projeto
