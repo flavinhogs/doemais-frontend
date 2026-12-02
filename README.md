@@ -107,3 +107,4 @@ Projeto desenvolvido para fins educacionais, com foco no aprendizado de desenvol
 ---
 
 **Doe+ — Uma doação. Muitas vidas.**
+## Desenvolvedor: Flávio Gonçalves da Silva
